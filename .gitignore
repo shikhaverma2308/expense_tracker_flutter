@@ -1,0 +1,16 @@
+
+.flutter-plugins
+.packages
+.pub-cache
+build/
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+**/android/.gradle
+**/ios/Pods
+**/ios/.symlinks
+**/ios/Flutter/Flutter.framework
+**/ios/ServiceDefinitions.json
+*.lock
